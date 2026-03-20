@@ -1,0 +1,344 @@
+<!DOCTYPE html>
+
+<html class="dark" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>F&amp;B Strategy | The Architectural Sommelier</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;700;800&amp;family=Inter:wght@400;500;600&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    colors: {
+                        "secondary-dim": "#00c3eb",
+                        "on-secondary-fixed-variant": "#00586c",
+                        "primary-dim": "#709bff",
+                        "tertiary-fixed-dim": "#bfd3ee",
+                        "error-dim": "#d7383b",
+                        "on-surface": "#eaeef6",
+                        "on-primary": "#002a6c",
+                        "on-primary-container": "#001f55",
+                        "on-error-container": "#ffa8a3",
+                        "secondary-fixed": "#79dfff",
+                        "tertiary": "#e4efff",
+                        "on-secondary-container": "#eefaff",
+                        "on-secondary": "#004352",
+                        "on-surface-variant": "#a7abb2",
+                        "tertiary-fixed": "#cde1fc",
+                        "surface-dim": "#0a0f14",
+                        "on-primary-fixed": "#000000",
+                        "tertiary-container": "#cde1fc",
+                        "surface-container-highest": "#1f262e",
+                        "surface-container": "#141a20",
+                        "primary-fixed-dim": "#6390f7",
+                        "surface-variant": "#1f262e",
+                        "outline": "#71767c",
+                        "secondary": "#00d2fd",
+                        "on-tertiary": "#475a70",
+                        "inverse-surface": "#f7f9ff",
+                        "surface-container-high": "#1a2027",
+                        "surface-container-low": "#0e1419",
+                        "primary": "#8bacff",
+                        "on-background": "#eaeef6",
+                        "surface-container-lowest": "#000000",
+                        "error": "#ff716c",
+                        "secondary-fixed-dim": "#1cd5ff",
+                        "inverse-on-surface": "#51555c",
+                        "background": "#0a0f14",
+                        "on-tertiary-fixed-variant": "#485b72",
+                        "tertiary-dim": "#bfd3ee",
+                        "surface-tint": "#8bacff",
+                        "error-container": "#9f0519",
+                        "on-primary-fixed-variant": "#002868",
+                        "surface": "#0a0f14",
+                        "surface-bright": "#252d35",
+                        "primary-fixed": "#759eff",
+                        "primary-container": "#759eff",
+                        "outline-variant": "#43484e",
+                        "inverse-primary": "#255abe",
+                        "on-tertiary-fixed": "#2c3f54",
+                        "on-error": "#490006",
+                        "on-tertiary-container": "#3e5268",
+                        "secondary-container": "#00677e",
+                        "on-secondary-fixed": "#003a47"
+                    },
+                    fontFamily: {
+                        "headline": ["Manrope"],
+                        "body": ["Inter"],
+                        "label": ["Inter"]
+                    },
+                    borderRadius: {
+                        "DEFAULT": "0.125rem",
+                        "lg": "0.25rem",
+                        "xl": "0.5rem",
+                        "full": "0.75rem"
+                    },
+                },
+            },
+        }
+    </script>
+<style>
+        .glass-card {
+            background: rgba(26, 32, 39, 0.7);
+            backdrop-filter: blur(24px);
+            border: 1px solid rgba(67, 72, 78, 0.15);
+        }
+        .neon-glow {
+            box-shadow: 0 0 20px rgba(0, 210, 253, 0.15);
+        }
+        .text-gradient {
+            background: linear-gradient(135deg, #8bacff, #00d2fd);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+        }
+        .bg-btn-primary {
+            background: linear-gradient(135deg, #8bacff, #759eff);
+        }
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+    </style>
+</head>
+<body class="bg-background text-on-background font-body selection:bg-secondary/30">
+<!-- TopNavBar -->
+<nav class="fixed top-0 w-full z-50 bg-[#0a0f14]/70 backdrop-blur-xl border-b border-[#43484e]/15 shadow-2xl shadow-[#002B5B]/20">
+<div class="flex justify-between items-center px-8 py-4 max-w-7xl mx-auto">
+<div class="text-xl font-black text-[#eaeef6] tracking-tighter font-headline" style="">F&amp;B Strategy</div>
+<div class="hidden md:flex gap-8 items-center">
+<a class="text-[#eaeef6]/60 hover:text-[#8bacff] transition-colors font-headline font-bold tracking-tight" href="#expertise" style="">Chuyên gian</a>
+<a class="text-[#00d2fd] font-bold border-b-2 border-[#00d2fd] pb-1 font-headline tracking-tight" href="#services" style="">Services</a>
+<a class="text-[#eaeef6]/60 hover:text-[#8bacff] transition-colors font-headline font-bold tracking-tight" href="#portfolio" style="">Portfolio</a>
+<a class="text-[#eaeef6]/60 hover:text-[#8bacff] transition-colors font-headline font-bold tracking-tight" href="#contact" style="">Contact</a>
+</div>
+<button class="bg-btn-primary text-on-primary px-6 py-2.5 rounded-md font-headline font-bold text-sm hover:shadow-[0_0_20px_rgba(139,172,255,0.4)] transition-all active:scale-95 duration-200" style="">
+                Consultation
+            </button>
+</div>
+</nav>
+<main>
+<!-- Hero Section -->
+<section class="relative min-h-screen flex items-center pt-20 overflow-hidden">
+<div class="absolute top-1/4 -left-20 w-96 h-96 bg-primary/10 blur-[100px] rounded-full"></div>
+<div class="absolute bottom-1/4 -right-20 w-96 h-96 bg-secondary/10 blur-[120px] rounded-full"></div>
+<div class="max-w-7xl mx-auto px-8 grid md:grid-cols-2 gap-16 items-center z-10">
+<div>
+<span class="label-md uppercase tracking-[0.2em] text-secondary font-semibold mb-6 block" style="">Legacy Consultant</span>
+<h1 class="text-5xl md:text-7xl font-extrabold font-headline tracking-tighter leading-tight mb-8" style="">
+                        Mastering the Art of <span class="text-gradient" style="">Food &amp; Beverage Strategy</span>
+</h1>
+<p class="text-xl text-on-surface-variant mb-10 max-w-lg leading-relaxed" style="">
+                        Architecting profitable culinary ecosystems through <span class="text-on-surface font-bold" style="">35 years</span> of European operational excellence and strategic foresight.
+                    </p>
+<div class="flex gap-4">
+<button class="bg-btn-primary text-on-primary px-8 py-4 rounded-md font-headline font-bold text-lg hover:shadow-[0_0_25px_rgba(139,172,255,0.3)] transition-all" style="">
+                            View Methodology
+                        </button>
+<button class="border border-outline-variant/30 text-on-surface px-8 py-4 rounded-md font-headline font-bold text-lg hover:bg-surface-container-high transition-all" style="">
+                            Contact
+                        </button>
+</div>
+</div>
+<div class="relative group">
+<div class="absolute -inset-4 bg-secondary/20 blur-2xl rounded-xl opacity-50 group-hover:opacity-100 transition duration-500"></div>
+<div class="relative aspect-[4/5] rounded-xl overflow-hidden bg-surface-container-low border border-outline-variant/20">
+<img alt="F&amp;B Expert Portrait" class="w-full h-full object-cover grayscale hover:grayscale-0 transition duration-700" data-alt="Professional portrait of a high-end F&amp;B consultant, male, around 55 years old, European, sophisticated style." src="https://lh3.googleusercontent.com/aida-public/AB6AXuDSzbmBCe92xtKjN8NNin4bGYMzXszn5CO_qM32XQxA_FzqLP79balpUDamnaCRjIRmLoG1fr-mE_88uRb5G6svo9putrotYMjjkNLtAQBvbElDOT_3h8R5NBYXG8Wks35y9PExBkMVR_Ub36wshW0ccvlvhI184giFFYhiglBUSplyZ9rbEuXQ2WR8mu-QnZC-_5upZkEU7cSeUQrQMkwfosiqwiaK77a_Esxy3dWIj43k9h-hXLT_W7XSvy-Opdks-r0JxG1TwEbY" style=""/>
+</div>
+<div class="absolute -bottom-8 -left-8 glass-card p-6 rounded-lg neon-glow border-l-4 border-secondary">
+<div class="text-4xl font-black font-headline text-secondary" style="">35+</div>
+<div class="text-xs font-bold tracking-widest uppercase text-on-surface/60" style="">Years in EU Market</div>
+</div>
+</div>
+</div>
+</section>
+<!-- About Me / Expertise -->
+<section class="py-32 bg-surface-container-low" id="expertise">
+<div class="max-w-7xl mx-auto px-8">
+<div class="flex flex-col md:flex-row gap-16 items-start">
+<div class="md:w-1/3 sticky top-32">
+<h2 class="text-4xl font-bold font-headline tracking-tight mb-6" style="">A Legacy Built on <br/><span class="text-secondary" style="">Precision.</span></h2>
+<div class="w-20 h-1 bg-gradient-to-r from-primary to-secondary mb-8"></div>
+</div>
+<div class="md:w-2/3 space-y-12">
+<p class="text-2xl font-headline font-light leading-snug text-on-surface" style="">
+                            Operating from the heart of Germany, my consultancy bridges the gap between traditional European hospitality values and the aggressive pace of modern F&amp;B innovation.
+                        </p>
+<div class="grid sm:grid-cols-2 gap-8">
+<div class="p-8 rounded-lg bg-surface-container-lowest border border-outline-variant/10">
+<span class="material-symbols-outlined text-secondary text-3xl mb-4" style="">public</span>
+<h4 class="text-xl font-bold font-headline mb-3" style="">Pan-European Scope</h4>
+<p class="text-on-surface-variant leading-relaxed" style="">Strategic deployment across DACH regions, France, and Italy, navigating diverse regulatory landscapes and cultural palates.</p>
+</div>
+<div class="p-8 rounded-lg bg-surface-container-lowest border border-outline-variant/10">
+<span class="material-symbols-outlined text-secondary text-3xl mb-4" style="">analytics</span>
+<h4 class="text-xl font-bold font-headline mb-3" style="">Operational Rigor</h4>
+<p class="text-on-surface-variant leading-relaxed" style="">Refining backend systems to ensure peak efficiency without sacrificing the artisanal soul of the culinary experience.</p>
+</div>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- Services Section -->
+<section class="py-32 relative overflow-hidden" id="services">
+<div class="absolute top-0 right-0 w-[500px] h-[500px] bg-secondary/5 blur-[150px] rounded-full"></div>
+<div class="max-w-7xl mx-auto px-8 relative z-10">
+<div class="text-center mb-20">
+<h2 class="text-4xl font-bold font-headline mb-4" style="">Strategic Interventions</h2>
+<p class="text-on-surface-variant" style="">High-impact services for luxury hospitality and volume commercial F&amp;B.</p>
+</div>
+<div class="grid md:grid-cols-2 lg:grid-cols-4 gap-6">
+<!-- Service 1 -->
+<div class="glass-card p-8 rounded-xl border border-secondary/20 hover:border-secondary/50 transition-all group">
+<div class="w-12 h-12 rounded-lg bg-secondary/10 flex items-center justify-center mb-6 group-hover:scale-110 transition-transform">
+<span class="material-symbols-outlined text-secondary" style="">strategy</span>
+</div>
+<h3 class="text-xl font-bold font-headline mb-4" style="">Consultancy</h3>
+<p class="text-sm text-on-surface-variant leading-relaxed mb-6" style="">High-level advisory for boards and owners looking to redefine their market positioning.</p>
+<ul class="text-xs space-y-2 text-on-surface/70">
+<li class="flex items-center gap-2" style=""><span class="w-1 h-1 bg-secondary rounded-full"></span> Concept Development</li>
+<li class="flex items-center gap-2" style=""><span class="w-1 h-1 bg-secondary rounded-full"></span> Feasibility Studies</li>
+</ul>
+</div>
+<!-- Service 2 -->
+<div class="glass-card p-8 rounded-xl border border-secondary/20 hover:border-secondary/50 transition-all group">
+<div class="w-12 h-12 rounded-lg bg-secondary/10 flex items-center justify-center mb-6 group-hover:scale-110 transition-transform">
+<span class="material-symbols-outlined text-secondary" style="">speed</span>
+</div>
+<h3 class="text-xl font-bold font-headline mb-4" style="">Efficiency</h3>
+<p class="text-sm text-on-surface-variant leading-relaxed mb-6" style="">Optimization of supply chains and labor models to maximize bottom-line performance.</p>
+<ul class="text-xs space-y-2 text-on-surface/70">
+<li class="flex items-center gap-2" style=""><span class="w-1 h-1 bg-secondary rounded-full"></span> P&amp;L Engineering</li>
+<li class="flex items-center gap-2" style=""><span class="w-1 h-1 bg-secondary rounded-full"></span> Waste Reduction</li>
+</ul>
+</div>
+<!-- Service 3 -->
+<div class="glass-card p-8 rounded-xl border border-secondary/20 hover:border-secondary/50 transition-all group">
+<div class="w-12 h-12 rounded-lg bg-secondary/10 flex items-center justify-center mb-6 group-hover:scale-110 transition-transform">
+<span class="material-symbols-outlined text-secondary" style="">restaurant_menu</span>
+</div>
+<h3 class="text-xl font-bold font-headline mb-4" style="">Menu Design</h3>
+<p class="text-sm text-on-surface-variant leading-relaxed mb-6" style="">Curating culinary narratives that balance aesthetic allure with operational feasibility.</p>
+<ul class="text-xs space-y-2 text-on-surface/70">
+<li class="flex items-center gap-2" style=""><span class="w-1 h-1 bg-secondary rounded-full"></span> Narrative Architecture</li>
+<li class="flex items-center gap-2" style=""><span class="w-1 h-1 bg-secondary rounded-full"></span> Nutritional Strategy</li>
+</ul>
+</div>
+<!-- Service 4 -->
+<div class="glass-card p-8 rounded-xl border border-secondary/20 hover:border-secondary/50 transition-all group">
+<div class="w-12 h-12 rounded-lg bg-secondary/10 flex items-center justify-center mb-6 group-hover:scale-110 transition-transform">
+<span class="material-symbols-outlined text-secondary" style="">trending_up</span>
+</div>
+<h3 class="text-xl font-bold font-headline mb-4" style="">Expansion</h3>
+<p class="text-sm text-on-surface-variant leading-relaxed mb-6" style="">Identifying and penetrating new European markets with localized intelligence.</p>
+<ul class="text-xs space-y-2 text-on-surface/70">
+<li class="flex items-center gap-2" style=""><span class="w-1 h-1 bg-secondary rounded-full"></span> Scalability Audits</li>
+<li class="flex items-center gap-2" style=""><span class="w-1 h-1 bg-secondary rounded-full"></span> Cross-Border Compliance</li>
+</ul>
+</div>
+</div>
+</div>
+</section>
+<!-- Portfolio Bento Grid -->
+<section class="py-32 bg-surface-container-low/50" id="portfolio">
+<div class="max-w-7xl mx-auto px-8">
+<div class="flex justify-between items-end mb-16">
+<div>
+<h2 class="text-4xl font-bold font-headline mb-2" style="">Selected Works</h2>
+<p class="text-on-surface-variant" style="">Defining the benchmark for European hospitality.</p>
+</div>
+<button class="text-secondary font-bold hover:underline flex items-center gap-2" style="">
+                        View Full Archive <span class="material-symbols-outlined" style="">arrow_forward</span>
+</button>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-3 gap-6 auto-rows-[300px]">
+<div class="md:col-span-2 relative group overflow-hidden rounded-xl border border-outline-variant/15">
+<img alt="Luxury Bar Project" class="w-full h-full object-cover group-hover:scale-105 transition duration-700" data-alt="Interior of a high-end cocktail bar with blue ambient lighting" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBToJJputihwtvlSxpa3UsfMBEHxOkCF14f9gSgy4z1MURBN1fykpTnohbiK-cgWicJcvhp-210IefMGwikNECxHEEMK8WXaRiwTI5i8iJrgRkNBxMSAbiCAgAmdbRcKVwfR4zTlE5Rz--kR5rrPfXgA_s3NsDTC2r0x8J9j85rdJoB8DBw96Q3iduO-K3JNtEu_DQKsR7JOR9AkTl5gFpl0lEPpUk44ES2Kx8sN2Ak5VuSNXZNStMS_6BwVTFO4qGAwYnV6rf38MZC" style=""/>
+<div class="absolute inset-0 bg-gradient-to-t from-background via-background/20 to-transparent p-8 flex flex-col justify-end">
+<span class="text-xs font-bold uppercase tracking-widest text-secondary mb-2" style="">Berlin, DE</span>
+<h3 class="text-2xl font-bold font-headline" style="">The Sapphire Lounge</h3>
+</div>
+</div>
+<div class="relative group overflow-hidden rounded-xl border border-outline-variant/15">
+<img alt="Michelin Star Menu Design" class="w-full h-full object-cover group-hover:scale-105 transition duration-700" data-alt="Gourmet dish presentation on a dark ceramic plate" src="https://lh3.googleusercontent.com/aida-public/AB6AXuChV9mU-X1rdm_q-1Bu2UxqEK7YuxQjhLVn-mxm4muXCZHY0Z8GoMBqwxhNXgaqzO_m2LGJmyfXwgk_lq12KmJuKAymnSZOMxD68IxCvtIVLKfjHYWgKOGHZPyNGITKH2R0d3Lc8keca8mMqx7EuylDlApz3xvXL5Bzh9A8Bc_4OlLQNwxc-Hd87hdio_TriZzQiFejU89J9ZXCPhB1xfzpBiZYbB6OafhnlXqneJ3rcD9BdZsacUYcoPPAi9Xpnw1_S8csiGhXHrKU" style=""/>
+<div class="absolute inset-0 bg-gradient-to-t from-background via-transparent p-8 flex flex-col justify-end">
+<span class="text-xs font-bold uppercase tracking-widest text-secondary mb-2" style="">Munich, DE</span>
+<h3 class="text-xl font-bold font-headline" style="">Vanguard Dining</h3>
+</div>
+</div>
+<div class="relative group overflow-hidden rounded-xl border border-outline-variant/15">
+<img alt="Hotel F&amp;B Strategy" class="w-full h-full object-cover group-hover:scale-105 transition duration-700" data-alt="Luxury hotel dining hall with grand architecture" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAg6knlnMc5lU-c1L0JlB1CMm-7j9Dl5oyahpJtGarA7qL970Sl3942ZDRddk7SgzO-v9WfyWysfpXCLAiXKu23UL4mf0Q9cz9o3OnNDAwRgVjT7OeVVBZyi0qvpwMXLikEpjmqUCXBpWh14TUaC4dclPMo4c-HUJ2VOiswvthKEvuBwXC9EOBmSS3QhCrScXX-lMYxKLqr2wGat_KqYSCUBRYxnFZ2veRZ_ydX1YYMvXRHa9lYEsde_aC8QTpFAKZVS3suo5IMF5yn" style=""/>
+<div class="absolute inset-0 bg-gradient-to-t from-background via-transparent p-8 flex flex-col justify-end">
+<span class="text-xs font-bold uppercase tracking-widest text-secondary mb-2" style="">Paris, FR</span>
+<h3 class="text-xl font-bold font-headline" style="">L'Eclat Hotel Group</h3>
+</div>
+</div>
+<div class="md:col-span-2 relative group overflow-hidden rounded-xl border border-outline-variant/15">
+<img alt="Volume Commercial F&amp;B" class="w-full h-full object-cover group-hover:scale-105 transition duration-700" data-alt="Busy urban restaurant scene with open kitchen" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDPTVofciO33-fKfnOCuog-N8Od81Qg1OC--6HEq4_mYmm6_SzAXrsIgYaNghcJmw-wRsB9k8AKxcWpyRDu1DDjRLDGXfqh03cl1hR4RUY3eQe3I2pF0xbk0-2q_be0e7pBrMbMhQjBRwdO7MeFG5eObK221A-hyOu_1BwMyGmPEiwAKDlgeZUkGHpwkQWsx92XKUY1IuSvUIu1W0H94_gEdmNfIG8nicyMaRpWM_eMSX0nYj-n2mdI36pKj6u46sZI-IDAVBwhKC6e" style=""/>
+<div class="absolute inset-0 bg-gradient-to-t from-background via-background/20 to-transparent p-8 flex flex-col justify-end">
+<span class="text-xs font-bold uppercase tracking-widest text-secondary mb-2" style="">London, UK</span>
+<h3 class="text-2xl font-bold font-headline" style="">The Hub Urban Kitchens</h3>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- Contact Section -->
+<section class="py-32 relative" id="contact">
+<div class="max-w-4xl mx-auto px-8 relative z-10">
+<div class="bg-surface-container-high rounded-2xl p-12 border border-outline-variant/15 neon-glow">
+<div class="text-center mb-12">
+<h2 class="text-4xl font-bold font-headline mb-4" style="">Start a Dialogue</h2>
+<p class="text-on-surface-variant" style="">Let's discuss how 35 years of strategy can elevate your next project.</p>
+</div>
+<form class="space-y-6">
+<div class="grid md:grid-cols-2 gap-6">
+<div class="space-y-2">
+<label class="text-xs font-bold uppercase tracking-widest text-on-surface/50" style="">Full Name</label>
+<input class="w-full bg-surface-container-highest border-transparent focus:border-secondary focus:ring-0 rounded-md py-4 px-6 transition-all" placeholder="Enter your name" type="text"/>
+</div>
+<div class="space-y-2">
+<label class="text-xs font-bold uppercase tracking-widest text-on-surface/50" style="">Email Address</label>
+<input class="w-full bg-surface-container-highest border-transparent focus:border-secondary focus:ring-0 rounded-md py-4 px-6 transition-all" placeholder="email@example.com" type="email"/>
+</div>
+</div>
+<div class="space-y-2">
+<label class="text-xs font-bold uppercase tracking-widest text-on-surface/50" style="">Inquiry Type</label>
+<select class="w-full bg-surface-container-highest border-transparent focus:border-secondary focus:ring-0 rounded-md py-4 px-6 transition-all">
+<option>Consultancy</option>
+<option>Operational Audit</option>
+<option>Speaking Engagement</option>
+<option>Partnership</option>
+</select>
+</div>
+<div class="space-y-2">
+<label class="text-xs font-bold uppercase tracking-widest text-on-surface/50" style="">Message</label>
+<textarea class="w-full bg-surface-container-highest border-transparent focus:border-secondary focus:ring-0 rounded-md py-4 px-6 transition-all" placeholder="Describe your vision..." rows="4"></textarea>
+</div>
+<button class="w-full bg-btn-primary text-on-primary py-5 rounded-md font-headline font-bold text-lg hover:shadow-[0_0_30px_rgba(139,172,255,0.4)] transition-all" style="" type="submit">
+                            Request Consultation
+                        </button>
+</form>
+</div>
+</div>
+</section>
+</main>
+<!-- Footer -->
+<footer class="bg-[#0a0f14] w-full py-12 px-8 border-t border-[#43484e]/15">
+<div class="flex flex-col md:flex-row justify-between items-center gap-8 max-w-7xl mx-auto">
+<div class="text-lg font-bold text-[#eaeef6] font-headline" style="">Architectural Sommelier</div>
+<div class="flex gap-8">
+<a class="text-[#eaeef6]/40 hover:text-[#8bacff] transition-colors duration-300 font-['Inter'] text-sm tracking-wide uppercase" href="#" style="">Privacy Policy</a>
+<a class="text-[#eaeef6]/40 hover:text-[#8bacff] transition-colors duration-300 font-['Inter'] text-sm tracking-wide uppercase" href="#" style="">Terms of Service</a>
+<a class="text-[#eaeef6]/40 hover:text-[#8bacff] transition-colors duration-300 font-['Inter'] text-sm tracking-wide uppercase" href="#" style="">LinkedIn</a>
+<a class="text-[#eaeef6]/40 hover:text-[#8bacff] transition-colors duration-300 font-['Inter'] text-sm tracking-wide uppercase" href="#" style="">Impressum</a>
+</div>
+<div class="text-[#eaeef6]/40 font-['Inter'] text-sm tracking-wide uppercase" style="">
+                © 2024 Architectural Sommelier. 35 Years of European Excellence.
+            </div>
+</div>
+</footer>
+</body></html>
